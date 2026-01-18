@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url("images/chocolate-background.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+div {
+  border: solid 1px red;
+  max-width: 800px;
+  width: 90%;
+  margin-inline: auto;
+  margin-block: 100px;
+  background-color: rgba(255, 228, 196, 0.9);
+}
+header {
+  text-align: center;
+  padding-block: 20px;
+}
+section {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 6px;
+}
+footer {
+  text-align: center;
+}
+ul {
+  border: solid 2px;
+  list-style: none;
+}
+ul li span {
+  float: right;
+}
+main {
+  padding-inline: 16px;
+}
+footer {
+  padding-block: 16px;
+}
+ul li {
+  font-size: 18px;
+  padding: 6px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+footer hr {
+  margin-bottom: 8px;
+}
+a {
+  padding-block: 16px;
+  text-decoration: none;
+}
+h1,
+h2 {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  letter-spacing: 1px;
+}
